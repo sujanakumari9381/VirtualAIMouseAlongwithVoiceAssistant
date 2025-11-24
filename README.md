@@ -122,18 +122,6 @@ python main.py
 
 ---
 
-## 📁 **Project Structure**
-
-```
-AI-Virtual-Mouse/
-│
-├── main.py                # Main script
-├── README.md              # Documentation
-└── requirements.txt       # Dependencies list
-```
-
----
-
 ## 🧠 **How the System Works**
 
 ### **1. Gesture Detection**
@@ -168,12 +156,4 @@ AI-Virtual-Mouse/
 
 ---
 
-## 🌟 **Future Improvements**
-
-* Add custom voice command configuration
-* Gesture calibration for different hand sizes
-* Multi-hand gesture combinations
-* UI overlay showing detected gestures in real-time
-
----
 
